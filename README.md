@@ -2,9 +2,9 @@
 
 A React-based product listing interface using the Products API.
 
-**Live Demo:** [Your deployed link here]
+**Live Demo:** https://product-listing-nu-eight.vercel.app/
 
-**GitHub Repo:** [Your repo link here]
+**GitHub Repo:** https://github.com/tilak9606/product-listing
 
 ---
 
@@ -43,7 +43,7 @@ https://api.freeapi.app/api/v1/public/randomproducts
 ### Getting Started
 
 ```bash
-git clone [your-repo-url]
+git clone git@github.com:tilak9606/product-listing.git
 cd product-listing
 npm install
 npm run dev
